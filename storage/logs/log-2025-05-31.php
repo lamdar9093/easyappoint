@@ -1,0 +1,51 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-05-31 05:59:25 --> 404 Page Not Found: Ws/v1
+ERROR - 2025-05-31 15:04:42 --> Could not find the language line "please_select"
+ERROR - 2025-05-31 15:04:42 --> Could not find the language line "please_select"
+ERROR - 2025-05-31 19:13:40 --> 404 Page Not Found: Metadata/index
+ERROR - 2025-05-31 19:13:40 --> 404 Page Not Found: BaseR4/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: BaseDstu2/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: Fhir/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: BaseR2/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: BaseR3/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: R5/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: BaseR5/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: BaseDstu3/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: R3/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: BaseDstu2/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: R3/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: R2/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: BaseR3/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: BaseR2/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: Fhir/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: BaseDstu3/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: R5/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: R4/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: Fhir-server/api
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: BaseR4/metadata
+ERROR - 2025-05-31 19:13:41 --> 404 Page Not Found: BaseR5/metadata
+ERROR - 2025-05-31 19:13:42 --> 404 Page Not Found: Metadata/index
+ERROR - 2025-05-31 19:13:42 --> 404 Page Not Found: R4/metadata
+ERROR - 2025-05-31 19:13:42 --> 404 Page Not Found: Fhir/metadata
+ERROR - 2025-05-31 19:13:42 --> 404 Page Not Found: R5/metadata
+ERROR - 2025-05-31 19:13:42 --> 404 Page Not Found: Fhir-server/api
+ERROR - 2025-05-31 19:13:42 --> 404 Page Not Found: BaseR5/metadata
+ERROR - 2025-05-31 19:13:42 --> 404 Page Not Found: BaseR3/metadata
+ERROR - 2025-05-31 19:13:42 --> 404 Page Not Found: BaseR4/metadata
+ERROR - 2025-05-31 19:13:42 --> 404 Page Not Found: BaseDstu2/metadata
+ERROR - 2025-05-31 19:13:42 --> 404 Page Not Found: BaseR2/metadata
+ERROR - 2025-05-31 19:13:42 --> 404 Page Not Found: BaseDstu3/metadata
+ERROR - 2025-05-31 19:13:42 --> 404 Page Not Found: R3/metadata
+ERROR - 2025-05-31 19:13:43 --> 404 Page Not Found: Fhir/metadata
+ERROR - 2025-05-31 19:13:43 --> 404 Page Not Found: BaseDstu3/metadata
+ERROR - 2025-05-31 19:13:43 --> 404 Page Not Found: BaseR2/metadata
+ERROR - 2025-05-31 19:13:43 --> 404 Page Not Found: Fhir-server/api
+ERROR - 2025-05-31 19:13:43 --> 404 Page Not Found: R4/metadata
+ERROR - 2025-05-31 19:13:43 --> 404 Page Not Found: BaseR4/metadata
+ERROR - 2025-05-31 19:13:43 --> 404 Page Not Found: R3/metadata
+ERROR - 2025-05-31 19:13:43 --> 404 Page Not Found: BaseDstu2/metadata
+ERROR - 2025-05-31 19:13:43 --> 404 Page Not Found: R5/metadata
+ERROR - 2025-05-31 19:13:43 --> 404 Page Not Found: R2/metadata
+ERROR - 2025-05-31 19:13:43 --> 404 Page Not Found: BaseR5/metadata
+ERROR - 2025-05-31 19:13:43 --> 404 Page Not Found: BaseR3/metadata

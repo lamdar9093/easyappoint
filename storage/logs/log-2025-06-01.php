@@ -1,0 +1,30 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-06-01 21:33:31 --> JSON exception: {"success":false,"message":"Invalid credentials provided, please try again.","trace":"InvalidArgumentException 'Invalid credentials provided, please try again.' in \/var\/www\/easyappointments\/application\/controllers\/Login.php(84)\n#0 \/var\/www\/easyappointments\/system\/core\/CodeIgniter.php(481): Login->validate()\n#1 \/var\/www\/easyappointments\/index.php(331): require_once('...')\n#2 {main}"}
+ERROR - 2025-06-01 21:40:43 --> JSON exception: {"success":false,"message":"The provided username is already in use, please use a different one.","trace":"InvalidArgumentException 'The provided username is already in use, please use a different one.' in \/var\/www\/easyappointments\/application\/models\/Providers_model.php(127)\n#0 \/var\/www\/easyappointments\/application\/models\/Providers_model.php(66): Providers_model->validate()\n#1 \/var\/www\/easyappointments\/application\/controllers\/Providers.php(184): Providers_model->save()\n#2 \/var\/www\/easyappointments\/system\/core\/CodeIgniter.php(481): Providers->store()\n#3 \/var\/www\/easyappointments\/index.php(331): require_once('...')\n#4 {main}"}
+ERROR - 2025-06-01 21:41:22 --> JSON exception: {"success":false,"message":"Invalid credentials provided, please try again.","trace":"InvalidArgumentException 'Invalid credentials provided, please try again.' in \/var\/www\/easyappointments\/application\/controllers\/Login.php(84)\n#0 \/var\/www\/easyappointments\/system\/core\/CodeIgniter.php(481): Login->validate()\n#1 \/var\/www\/easyappointments\/index.php(331): require_once('...')\n#2 {main}"}
+ERROR - 2025-06-01 21:41:30 --> JSON exception: {"success":false,"message":"Invalid credentials provided, please try again.","trace":"InvalidArgumentException 'Invalid credentials provided, please try again.' in \/var\/www\/easyappointments\/application\/controllers\/Login.php(84)\n#0 \/var\/www\/easyappointments\/system\/core\/CodeIgniter.php(481): Login->validate()\n#1 \/var\/www\/easyappointments\/index.php(331): require_once('...')\n#2 {main}"}
+ERROR - 2025-06-01 21:41:39 --> JSON exception: {"success":false,"message":"Invalid credentials provided, please try again.","trace":"InvalidArgumentException 'Invalid credentials provided, please try again.' in \/var\/www\/easyappointments\/application\/controllers\/Login.php(84)\n#0 \/var\/www\/easyappointments\/system\/core\/CodeIgniter.php(481): Login->validate()\n#1 \/var\/www\/easyappointments\/index.php(331): require_once('...')\n#2 {main}"}
+ERROR - 2025-06-01 21:41:44 --> JSON exception: {"success":false,"message":"Invalid credentials provided, please try again.","trace":"InvalidArgumentException 'Invalid credentials provided, please try again.' in \/var\/www\/easyappointments\/application\/controllers\/Login.php(84)\n#0 \/var\/www\/easyappointments\/system\/core\/CodeIgniter.php(481): Login->validate()\n#1 \/var\/www\/easyappointments\/index.php(331): require_once('...')\n#2 {main}"}
+ERROR - 2025-06-01 21:41:52 --> JSON exception: {"success":false,"message":"Invalid credentials provided, please try again.","trace":"InvalidArgumentException 'Invalid credentials provided, please try again.' in \/var\/www\/easyappointments\/application\/controllers\/Login.php(84)\n#0 \/var\/www\/easyappointments\/system\/core\/CodeIgniter.php(481): Login->validate()\n#1 \/var\/www\/easyappointments\/index.php(331): require_once('...')\n#2 {main}"}
+ERROR - 2025-06-01 21:56:15 --> Notifications - Could not email confirmation details of appointment (9) : SMTP Error: Could not authenticate.
+ERROR - 2025-06-01 21:56:15 --> #0 /var/www/easyappointments/vendor/phpmailer/phpmailer/src/PHPMailer.php(2058): PHPMailer\PHPMailer\PHPMailer->smtpConnect()
+#1 /var/www/easyappointments/vendor/phpmailer/phpmailer/src/PHPMailer.php(1687): PHPMailer\PHPMailer\PHPMailer->smtpSend()
+#2 /var/www/easyappointments/vendor/phpmailer/phpmailer/src/PHPMailer.php(1521): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /var/www/easyappointments/application/libraries/Email_messages.php(119): PHPMailer\PHPMailer\PHPMailer->send()
+#4 /var/www/easyappointments/application/libraries/Notifications.php(83): Email_messages->send_appointment_saved()
+#5 /var/www/easyappointments/application/controllers/Booking.php(463): Notifications->notify_appointment_saved()
+#6 /var/www/easyappointments/system/core/CodeIgniter.php(481): Booking->register()
+#7 /var/www/easyappointments/index.php(331): require_once('...')
+#8 {main}
+ERROR - 2025-06-01 21:57:53 --> Notifications - Could not email confirmation details of appointment (10) : SMTP Error: Could not authenticate.
+ERROR - 2025-06-01 21:57:53 --> #0 /var/www/easyappointments/vendor/phpmailer/phpmailer/src/PHPMailer.php(2058): PHPMailer\PHPMailer\PHPMailer->smtpConnect()
+#1 /var/www/easyappointments/vendor/phpmailer/phpmailer/src/PHPMailer.php(1687): PHPMailer\PHPMailer\PHPMailer->smtpSend()
+#2 /var/www/easyappointments/vendor/phpmailer/phpmailer/src/PHPMailer.php(1521): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /var/www/easyappointments/application/libraries/Email_messages.php(119): PHPMailer\PHPMailer\PHPMailer->send()
+#4 /var/www/easyappointments/application/libraries/Notifications.php(83): Email_messages->send_appointment_saved()
+#5 /var/www/easyappointments/application/controllers/Booking.php(463): Notifications->notify_appointment_saved()
+#6 /var/www/easyappointments/system/core/CodeIgniter.php(481): Booking->register()
+#7 /var/www/easyappointments/index.php(331): require_once('...')
+#8 {main}
+ERROR - 2025-06-01 21:59:05 --> JSON exception: {"success":false,"message":"Invalid credentials provided, please try again.","trace":"InvalidArgumentException 'Invalid credentials provided, please try again.' in \/var\/www\/easyappointments\/application\/controllers\/Login.php(84)\n#0 \/var\/www\/easyappointments\/system\/core\/CodeIgniter.php(481): Login->validate()\n#1 \/var\/www\/easyappointments\/index.php(331): require_once('...')\n#2 {main}"}
