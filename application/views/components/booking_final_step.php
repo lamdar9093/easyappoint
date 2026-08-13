@@ -23,6 +23,15 @@
        
         </div>
 
+        <div class="row frame-content m-auto mb-4">
+            <div class="col">
+                <div class="alert alert-warning text-center mb-0" role="alert">
+                    <i class="fas fa-exclamation-triangle me-2"></i>
+                    Coin de rue Léger et Boulevard industriel fermé
+                </div>
+            </div>
+        </div>
+
         <?php slot('after_details'); ?>
         
         <?php if (setting('require_captcha')): ?>
